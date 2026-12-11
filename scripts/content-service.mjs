@@ -37,7 +37,7 @@ export const condoEn = {
       <li><strong>Walls.</strong> <a href="/venetian-plaster/">Venetian plaster</a> by our own masters, wherever you want a finish with depth.</li>
       </ul>` },
     { id: 'kitchens', alt: true, label: 'Kitchens', h2: 'Kitchens in a condo', html: `
-      <p>A condo kitchen is shaped by the building before it is shaped by the design: where plumbing and ventilation can run, which walls are shared, and what the association allows. We check what can move first, then design around it.</p>
+      <p>A condo kitchen is shaped by the building before it is shaped by the design: where plumbing and ventilation can run, which walls are shared, and what the association allows. We check what can move first, then design around it. What a building usually allows, from moving the sink to venting the hood, is in our guide to <a href="/guides/miami-condo-kitchen-remodel-rules/">condo kitchen rules in Miami</a>.</p>
       <ul>
       <li><strong>Layout.</strong> Including opening a closed kitchen to the living room where the building allows it.</li>
       <li><strong>Joinery and stone.</strong> Cabinetry, counters and islands, from light oak to black stone.</li>
@@ -49,9 +49,9 @@ export const condoEn = {
     { id: 'building', alt: true, label: 'Building rules', h2: 'Building rules, board approval and work hours', html: `
       <p>Every building has its own rules. Typically that means association approval for the plans, restricted work hours, elevator reservations and an insurance certificate (COI) for the building. Always check your own building&#x27;s rules. Ours is to take the paperwork off your hands.</p>
       <div class="facts"><div><b>M5 prepares</b><span>The board paperwork, the COI for your building, elevator bookings and the plan for noise-hour rules.</span></div><div><b>Contractor partners pull permits</b><span>Permits are pulled by our licensed &amp; insured Florida contractor partners, who carry the insurance.</span></div><div><b>You decide</b><span>You approve the design and the itemized estimate, and sign changes before they are made.</span></div></div>
-      <p>The full checklist is in our guide to <a href="/guides/miami-condo-renovation/">condo renovation rules in Miami</a>.</p>` },
+      <p>The full checklist is in our guide to <a href="/guides/miami-condo-renovation/">condo renovation rules in Miami</a>, and how long each stage usually takes is in our <a href="/guides/condo-renovation-timeline-miami/">condo renovation timeline</a>.</p>` },
     { id: 'budget', label: 'Timeline and budget', h2: 'Timeline and budget', html: `
-      <p>A typical full renovation project with M5 is $200–250K. We price every project after visiting the space, so there is no guessing over the phone: you get an itemized estimate 48 hours after the visit, and it changes only through a change order you approve first.</p>
+      <p>A typical full renovation project with M5 is $200–250K. We price every project after visiting the space, so there is no guessing over the phone: you get an itemized estimate 48 hours after the visit, and it changes only through a change order you approve first. Comparing companies? Take our <a href="/guides/choose-renovation-company-miami/">ten questions to ask before you sign</a> to every meeting.</p>
       <ol>
       <li><strong>Consultation and needs</strong> (about a week). We meet at your space and agree what success looks like.</li>
       <li><strong>Concept</strong> (about 1–2 weeks). Several directions for style and layout.</li>
@@ -124,7 +124,7 @@ export const homeEn = {
       <li>An itemized estimate before the contract, 48 hours after our visit.</li>
       <li>Payments by milestone, with no large upfront payment.</li>
       <li>Change orders signed by you first.</li>
-      <li>Lien releases from every subcontractor.</li>
+      <li>Lien releases from every subcontractor. See <a href="/guides/renovation-lien-releases-florida/">why lien releases matter in Florida</a>.</li>
       <li>Contract and partner insurance certificates on request.</li>
       <li>A 1-year written warranty on every project.</li>
       </ul>` },

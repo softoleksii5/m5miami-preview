@@ -21,7 +21,7 @@ export const guideCondoEn = {
       <li><strong>The building management.</strong> Management usually runs the practical side: the application form, work schedules, elevator reservations, deposits and access.</li>
       <li><strong>The building department.</strong> Work that touches plumbing, electrical, walls, windows or air conditioning generally needs a permit from the county or city.</li>
       </ul>
-      <p>Requirements differ from one building to the next. Before you plan, ask management for the renovation rules and the application form.</p>` },
+      <p>Requirements differ from one building to the next. Before you plan, ask management for the renovation rules and the application form. Planning a kitchen? See <a href="/guides/miami-condo-kitchen-remodel-rules/">what a Miami condo allows in a kitchen</a>.</p>` },
     { id: 'rules', alt: true, label: '02', h2: 'Typical building rules', html: `
       <p>These are the rules owners meet most often. Treat them as typical, and check your building&#x27;s own rules for the details.</p>
       <ul>
@@ -33,7 +33,7 @@ export const guideCondoEn = {
       <li><strong>Contractor requirements.</strong> Some buildings require a contractor with a Florida license and insurance, or keep a list of approved ones.</li>
       </ul>` },
     { id: 'permits', label: '03', h2: 'Permits: when they apply and who pulls them', html: `
-      <p>Purely cosmetic work, such as paint and surface finishes, generally does not need a permit. Moving plumbing, changing electrical circuits, opening or moving walls, replacing windows or changing air conditioning generally does, and the contractor, who holds the Florida license, pulls the permit. Ask the local building department if you are unsure.</p>
+      <p>Purely cosmetic work, such as paint and surface finishes, generally does not need a permit. For a wall finish in a tower, see <a href="/guides/venetian-plaster-condo-miami/">Venetian plaster in a Miami condo</a>. Moving plumbing, changing electrical circuits, opening or moving walls, replacing windows or changing air conditioning generally does, and the contractor, who holds the Florida license, pulls the permit. Ask the local building department if you are unsure.</p>
       <p>In an M5 project the permits are pulled by our licensed &amp; insured Florida contractor partners, who work under their own permit and contract. We coordinate the process, including the COI for your building, elevator bookings and noise-hour rules.</p>` },
     { id: 'timeline', alt: true, label: '04', h2: 'A realistic timeline', html: `
       <ol>
@@ -41,7 +41,7 @@ export const guideCondoEn = {
       <li><strong>Design and budget.</strong> At M5 this takes roughly 4–6 weeks, from the first consultation to the design, 3D and itemized budget.</li>
       <li><strong>Association approval.</strong> This varies from one association to another, and some boards review applications only at scheduled meetings. Submit early.</li>
       <li><strong>Permits,</strong> where the work needs them. The time depends on the building department.</li>
-      <li><strong>Construction,</strong> per the estimate, within the building&#x27;s work hours.</li>
+      <li><strong>Construction,</strong> per the estimate, within the building&#x27;s work hours. How long each stage usually takes, and what speeds it up, is in our <a href="/guides/condo-renovation-timeline-miami/">condo renovation timeline guide</a>.</li>
       <li><strong>Handover.</strong> Final cleaning, a walkthrough and closing out the deposit with the building.</li>
       </ol>` },
     { id: 'checklist', label: '05', h2: 'Checklist before you sign', html: `
@@ -49,7 +49,7 @@ export const guideCondoEn = {
       <li>You have your building&#x27;s renovation rules and application form.</li>
       <li>You know which insurance certificate the building requires, and who provides it.</li>
       <li>You know who pulls the permits, and under whose license.</li>
-      <li>The budget is itemized, in writing, and changes only through a change order you sign first.</li>
+      <li>The budget is itemized, in writing, and changes only through a change order you sign first. More in <a href="/guides/renovation-lien-releases-florida/">how to protect your money in a Florida renovation</a>.</li>
       <li>The schedule fits the building&#x27;s work hours and elevator windows.</li>
       <li>You can see the contractor&#x27;s license and insurance certificates.</li>
       </ul>
@@ -76,7 +76,7 @@ export const guideCostEn = {
   article: { date: '2026-10-26' },
   sections: [
     { id: 'read', label: 'How to read this', h2: 'How to read these numbers', html: `
-      <p>The ranges below are typical for Miami in 2026, based on market data and our own estimates. They help you plan. Your project gets an itemized, fixed estimate 48 hours after a free site visit, because the building, the layout, the finish level and what is behind the walls all move the number.</p>` },
+      <p>The ranges below are typical for Miami in 2026, based on market data and our own estimates. They help you plan. Your project gets an itemized, fixed estimate 48 hours after a free site visit, because the building, the layout, the finish level and what is behind the walls all move the number. Comparing quotes from several companies? Start with the <a href="/guides/choose-renovation-company-miami/">ten questions to ask before you sign</a>.</p>` },
     { id: 'full', alt: true, label: 'Full renovation', h2: 'Full condo and full house renovation', html: `
       <p>A typical full renovation project with M5 is $200–250K. What moves a project within and beyond that figure:</p>
       <ul>
@@ -91,7 +91,7 @@ export const guideCostEn = {
       <tr><td>Full kitchen remodel: cabinetry, stone, appliances</td><td>$40–80K</td></tr>
       <tr><td>High-end custom kitchen with island and joinery</td><td>$100–200K</td></tr>
       </tbody></table></div>
-      <p>The cost of a kitchen follows how much of it moves. A new layout with relocated plumbing and ventilation costs more than the same footprint with new cabinets. Other drivers are the cabinetry and joinery, stone counters and islands, appliances and lighting. Read about <a href="/condo-renovation/#kitchens">condo kitchens</a> and <a href="/home-renovation/#kitchens">house kitchens</a>.</p>` },
+      <p>The cost of a kitchen follows how much of it moves. A new layout with relocated plumbing and ventilation costs more than the same footprint with new cabinets. Other drivers are the cabinetry and joinery, stone counters and islands, appliances and lighting. Read about <a href="/condo-renovation/#kitchens">condo kitchens</a> and <a href="/home-renovation/#kitchens">house kitchens</a>. What the building decides in a condo kitchen is in our <a href="/guides/miami-condo-kitchen-remodel-rules/">condo kitchen rules guide</a>.</p>` },
     { id: 'bathrooms', alt: true, label: 'Bathrooms', h2: 'Bathrooms', html: `
       <div class="tblw"><table class="cmp"><thead><tr><th>Bathroom</th><th>Typical price, Miami 2026</th></tr></thead><tbody>
       <tr><td>Powder room or bathroom refresh</td><td>$8–14K</td></tr>
@@ -110,7 +110,7 @@ export const guideCostEn = {
       <li>An itemized estimate before the contract, 48 hours after our visit.</li>
       <li>Payments by milestone, with no large upfront payment.</li>
       <li>Change orders signed by you first.</li>
-      <li>Lien releases from every subcontractor.</li>
+      <li>Lien releases from every subcontractor. See <a href="/guides/renovation-lien-releases-florida/">why lien releases matter in Florida</a>.</li>
       <li>Contract and partner insurance certificates on request.</li>
       <li>A 1-year written warranty on every project.</li>
       </ul>` },
@@ -225,7 +225,7 @@ export const guideHumidityEn = {
       <li><strong>Hairline cracks.</strong> They are filled and refinished the same way, a small job rather than a repaint of the whole wall.</li>
       </ul>` },
     { id: 'price', alt: true, label: '06', h2: 'What it costs', html: `
-      <p>Typical prices in Miami for 2026, per square foot of wall: mineral plaster $15–20, marmorino $15–25, polished Venetian plaster $20–30, special finishes from $30. These include surface preparation, materials, hand application and the protective sealer, so a wet zone does not add a surprise line. Projects with M5 start at $10,000, and you get one fixed price in writing after a free site visit.</p>
+      <p>Typical prices in Miami for 2026, per square foot of wall: mineral plaster $24–29, marmorino $29–35, polished Venetian plaster $29–35, special finishes from $41. These include surface preparation, materials, hand application and the protective sealer, so a wet zone does not add a surprise line. Projects with M5 start at $10,000, and you get one fixed price in writing after a free site visit.</p>
       <p>Everything that moves the number is in <a href="/venetian-plaster/cost/">What Venetian plaster costs in Miami</a>. For the difference between the two most common finishes, see <a href="/venetian-plaster/marmorino/">marmorino plaster</a>.</p>` },
     { id: 'sample', label: '07', h2: 'See it before you decide', html: `
       <p>Humidity is easier to judge with a sample in your hand. Send us a photo of your wall on WhatsApp, and we make a real hand-made sample within 48 hours. A master then visits for free, holds the samples against your wall in your own light and checks the surface and the moisture situation. Browse finished walls in <a href="/portfolio/">our plaster work</a> or the <a href="/sample-library/">sample library</a>.</p>` },
