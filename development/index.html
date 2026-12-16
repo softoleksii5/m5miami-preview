@@ -207,6 +207,44 @@
   </form>
 </div></section>
 
+<section class="sec" id="watch"><div class="wrap"><div class="label">For investors</div><h2>Watch: how our first project works</h2>
+<style>
+#watch .vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px 0}
+#watch .vp{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#1d1b18;cursor:pointer}
+#watch .vp img,#watch .vp video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#watch .vp .soon{position:absolute;left:12px;right:12px;bottom:12px;color:#F4EEE4;font-size:13px;letter-spacing:.04em;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+#watch .vp .play{position:absolute;top:50%;left:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:rgba(244,238,228,.9)}
+#watch .vp .play:after{content:"";position:absolute;left:22px;top:17px;border-left:16px solid #1d1b18;border-top:11px solid transparent;border-bottom:11px solid transparent}
+@media(max-width:720px){#watch .vgrid{grid-template-columns:1fr 1fr}}
+</style>
+<div class="prose"><p>Short videos on how a project like ours comes together: the land, the design of two new townhomes, construction with licensed &amp; insured Florida contractor partners, and the sale. They explain the process, not a promise of returns.</p></div>
+<div class="vgrid">
+<div class="vp" data-src="" role="button" tabindex="0" aria-label="Video: the land"><img src="/img/p/villa-double-height-rooftop-pool/01-double-height-living-t.webp" alt="" loading="lazy" decoding="async"><span class="play"></span><span class="soon">01 · The land · coming soon</span></div>
+<div class="vp" data-src="" role="button" tabindex="0" aria-label="Video: the design"><img src="/img/w_villa-living-t.webp" alt="" loading="lazy" decoding="async"><span class="play"></span><span class="soon">02 · Two townhomes · coming soon</span></div>
+<div class="vp" data-src="" role="button" tabindex="0" aria-label="Video: build and sale"><img src="/img/w_villa-spiral-t.webp" alt="" loading="lazy" decoding="async"><span class="play"></span><span class="soon">03 · Build and sale · coming soon</span></div>
+</div>
+<h3>Get the project presentation</h3>
+<form class="lf-form" id="invForm" novalidate>
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="sr-only" for="inv-name">Your name</label><input id="inv-name" type="text" name="name" placeholder="Your name" autocomplete="name" required>
+<label class="sr-only" for="inv-email">Email</label><input id="inv-email" type="email" name="email" placeholder="Email" autocomplete="email" required>
+<button class="btn btn-ink" type="submit">Get the project presentation</button>
+<p class="lf-note">We send the presentation by email. <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms</a></p>
+<p class="lf-err" hidden>Your request has not been confirmed yet — please try again or write to hello@m5miami.com.</p>
+<p class="lf-ok" hidden>Thank you — we received your request and will email you the presentation.</p>
+</form>
+<script>
+(function(){
+document.querySelectorAll('#watch .vp').forEach(function(el){function go(){var u=el.getAttribute('data-src');if(!u||el.querySelector('video'))return;var v=document.createElement('video');v.src=u;v.controls=true;v.autoplay=true;v.playsInline=true;el.appendChild(v);var s=el.querySelector('.soon');if(s)s.remove();var p=el.querySelector('.play');if(p)p.remove();if(window.m5track)m5track('video_play',{placement:'development_watch'})}el.addEventListener('click',go);el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
+var f=document.getElementById('invForm');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();if(f._honey.value)return;var n=f.name.value.trim(),m=f.email.value.trim(),err=f.querySelector('.lf-err'),ok=f.querySelector('.lf-ok'),b=f.querySelector('button');
+if(!n||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){f.reportValidity&&f.reportValidity();return}
+if(!window.m5lead){err.hidden=false;return}
+b.disabled=true;err.hidden=true;ok.hidden=true;f._sid=f._sid||m5uuid();
+m5lead({submission_id:f._sid,intent:'lead',name:n,email:m,details:'Investor: project presentation request',lang:'en',service:'development',form_source:'development_investor'}).then(function(r){b.disabled=false;if(!r.ok){err.hidden=false;return}f._sid=null;f.reset();ok.hidden=false;if(window.m5track)m5track('lead_submit',{placement:'development_investor'})})});
+})();
+</script>
+</div></section>
+
 <section class="sec" id="work"><div class="wrap"><div class="label">Our work</div><h2>Homes our team has designed and finished</h2><div class="prose">
       <p>Completed projects by the M5 team, photographed after handover. See more in <a href="/work/">our work</a>.</p>
       <div class="grid"><a class="card" href="/projects/villa-white-courtyard-spiral-stair.html"><img src="/img/w_villa-spiral-t.webp" width="2000" height="1333" alt="Double-height living room with a sculpted white spiral stair" loading="lazy" decoding="async"><span class="tag">VILLA</span><div class="cap"><h3>White courtyard villa</h3><div class="m"><span>3 BEDROOMS</span><span>COURTYARD POOL</span></div><span class="go">View project &#8594;</span></div></a><a class="card" href="/projects/villa-grey-marble-walnut.html"><img src="/img/w_villa-living-t.webp" width="2000" height="1333" alt="Double-height living room with a white sectional and a grey marble stair" loading="lazy" decoding="async"><span class="tag">VILLA</span><div class="cap"><h3>Grey marble &amp; walnut villa</h3><div class="m"><span>1,378 SQ FT</span><span>2 BEDROOMS</span></div><span class="go">View project &#8594;</span></div></a><a class="card" href="/projects/villa-double-height-rooftop-pool.html"><img src="/img/p/villa-double-height-rooftop-pool/01-double-height-living-t.webp" width="2000" height="1333" alt="Double-height living room with a suspended LED light sculpture and a marble stair" loading="lazy" decoding="async"><span class="tag">VILLA</span><div class="cap"><h3>Double-height villa with rooftop</h3><div class="m"><span>4,500 SQ FT</span><span>36 FT CEILINGS</span></div><span class="go">View project &#8594;</span></div></a></div></div></div></section>
