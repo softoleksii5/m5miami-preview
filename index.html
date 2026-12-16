@@ -776,7 +776,7 @@ header,.h-cta,.qz,.xi,.qz-opt,.qz-opt .ic,.qz-form input,.xi-form input,#ldPlan,
 .dvh .hero-badge{color:#D9B87C;letter-spacing:.18em;font-size:12px;font-family:var(--mono)}
 .dvh h1{font-family:var(--font-display);font-weight:400;font-size:clamp(40px,1.2rem + 3.6vw,68px);line-height:1.03;max-width:9em;margin:18px 0}
 .dvh .hero-sub{max-width:32em;color:#E4DCCB;margin:0 0 28px}
-.dvh .dv-cap{margin-top:28px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:rgba(244,238,228,.75)}
+.dvh .dv-cap{position:absolute;right:22px;bottom:64px;z-index:2;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:rgba(244,238,228,.7)}.dvh .dv-note{font-size:12.5px;color:rgba(244,238,228,.72);margin:12px 0 0}@media(max-width:680px){.dvh .dv-cap{right:auto;left:16px;bottom:58px}}
 .dvh .hero-strip{position:absolute;left:0;right:0;bottom:0;z-index:2}
 @media(prefers-reduced-motion:reduce){.dvh .sl{animation:none}.dvh .sl:first-child{opacity:1}}
 </style>
@@ -787,13 +787,14 @@ header,.h-cta,.qz,.xi,.qz-opt,.qz-opt .ic,.qz-form input,.xi-form input,#ldPlan,
   <div class="wrap">
     <div class="hero-badge">DEVELOPMENT · SOUTH FLORIDA</div>
     <h1>New homes, from the land up.</h1>
-    <p class="hero-sub">We find land in South Florida, design new homes and build them with licensed &amp; insured contractor partners. Interiors and Venetian plaster by our own team.</p>
+    <p class="hero-sub">Invest in new homes in South Florida with M5. We find the land, design the homes and build them with licensed &amp; insured contractor partners.</p>
     <div class="hero-ctas">
-      <a class="btn btn-bone" href="#first-project">See our first project</a>
-      <a class="hero-link" href="#sell-lot">Sell us your lot</a>
+      <a class="btn btn-bone" href="#investors">Get the project presentation</a>
+      <a class="hero-link" href="#sell-lot">Sell us your land</a>
     </div>
-    <div class="dv-cap">FIRST PROJECT · TWO NEW TOWNHOMES · RENDERING</div>
+    <p class="dv-note">Leave your contact, our manager sends the deck and answers your questions.</p>
   </div>
+  <div class="dv-cap">Now in planning · two new townhomes · rendering</div>
   <div class="hero-strip">
     <div class="wrap"><span>DEVELOPMENT · DESIGN · BUILD</span><span data-i18n="hero.strip3">ENGLISH · SPANISH · UKRAINIAN · RUSSIAN</span></div>
   </div>
@@ -832,9 +833,9 @@ header,.h-cta,.qz,.xi,.qz-opt,.qz-opt .ic,.qz-form input,.xi-form input,#ldPlan,
   <p style="margin-top:22px"><a href="/development/">More about development →</a></p>
 </div></section>
 
-<section class="dv alt" id="first-project"><div class="wrap">
-  <div class="lbl">First project</div>
-  <h2>Two new townhomes, now in planning</h2>
+<section class="dv alt" id="current-project"><div class="wrap">
+  <div class="lbl">Now in planning</div>
+  <h2>Two new townhomes in South Florida</h2>
   <p class="lead">Two homes side by side, each with its own garage and driveway, glass to the floor and a private backyard with a pool, a covered patio and an outdoor kitchen for barbecues. Plans, finishes and pricing go to the list first.</p>
   <div class="pics">
     <figure><img src="/img/dev/03_backyard.webp" alt="Rendering: backyard of two new townhomes with pools, pergolas and outdoor kitchens" loading="lazy" decoding="async"><figcaption>RENDERING · BACKYARDS</figcaption></figure>
@@ -853,8 +854,8 @@ header,.h-cta,.qz,.xi,.qz-opt,.qz-opt .ic,.qz-form input,.xi-form input,#ldPlan,
 </div></section>
 
 <section class="dv" id="sell-lot"><div class="wrap">
-  <div class="lbl">Sell us your lot</div>
-  <h2>Have a vacant lot? We may buy it.</h2>
+  <div class="lbl">Sell us your land</div>
+  <h2>Have vacant land? We may buy it.</h2>
   <p class="lead">We buy lots from owners and agents. You deal with one team that has already checked the numbers, and you get a written answer either way.</p>
   <ul class="crit"><li><b>Where:</b> Miami-Dade and Broward</li><li><b>Size:</b> about 6,500–10,800 sq ft</li><li><b>Zoning:</b> allows two homes, such as townhomes or a duplex</li><li><b>Condition:</b> vacant land, no house to demolish</li></ul>
   <form class="lf-form" data-service="development" data-source="development_lot" data-lang="en" onsubmit="return m5InlineSubmit(event)">
@@ -929,14 +930,24 @@ header,.h-cta,.qz,.xi,.qz-opt,.qz-opt .ic,.qz-form input,.xi-form input,#ldPlan,
 
 <section class="dv alt" id="investors"><div class="wrap">
   <div class="lbl">For investors</div>
-  <h2>Watch: how our first project works</h2>
+  <h2>Watch: how our projects come together</h2>
   <p class="lead">Short videos on how a project like ours comes together: the land, the design, construction with licensed &amp; insured contractor partners, and the sale. Leave a request and our manager will get in touch with the details and the presentation.</p>
   <div class="vgrid">
     <div class="vp" data-src=""><img src="/img/dev/10_street_twilight.webp" alt="" loading="lazy" decoding="async"><span class="soon">01 · The land · coming soon</span></div>
     <div class="vp" data-src=""><img src="/img/dev/03_backyard.webp" alt="" loading="lazy" decoding="async"><span class="soon">02 · Two townhomes · coming soon</span></div>
     <div class="vp" data-src=""><img src="/img/dev/05_living.webp" alt="" loading="lazy" decoding="async"><span class="soon">03 · Build and sale · coming soon</span></div>
   </div>
-  <p><a class="btn btn-ink" href="/development/#watch">Get the project presentation</a></p>
+  <form class="lf-form" id="invForm" novalidate>
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label class="sr-only" for="inv-name">Your name</label><input id="inv-name" type="text" name="name" placeholder="Your name" autocomplete="name" required>
+    <label class="sr-only" for="inv-email">Email</label><input id="inv-email" type="email" name="email" placeholder="Email" autocomplete="email" required>
+    <label class="sr-only" for="inv-phone">Phone (optional)</label><input id="inv-phone" type="tel" name="phone" placeholder="Phone (optional)" autocomplete="tel">
+    <button class="btn btn-ink" type="submit">Get the project presentation</button>
+    <p class="lf-note">Leave your contact, our manager sends the deck and answers your questions. <a href="/privacy/">Privacy Policy</a></p>
+    <p class="lf-err" hidden>Your request has not been confirmed yet — please try again or write to hello@m5miami.com.</p>
+    <p class="lf-ok" hidden>Thank you — our manager will send you the presentation and get in touch.</p>
+  </form>
+  <script>(function(){var f=document.getElementById('invForm');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();if(f._honey.value)return;var n=f.name.value.trim(),m=f.email.value.trim(),ph=f.phone.value.trim(),err=f.querySelector('.lf-err'),ok=f.querySelector('.lf-ok'),b=f.querySelector('button');if(!n||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){f.reportValidity&&f.reportValidity();return}if(!window.m5lead){err.hidden=false;return}b.disabled=true;err.hidden=true;ok.hidden=true;f._sid=f._sid||m5uuid();m5lead({submission_id:f._sid,intent:'lead',name:n,email:m,phone:ph,details:'Investor: project presentation request',lang:'en',service:'development',form_source:'development_investor'}).then(function(r){b.disabled=false;if(!r.ok){err.hidden=false;return}f._sid=null;f.reset();ok.hidden=false;if(window.m5track)m5track('lead_submit',{placement:'development_investor'})})})})();</script>
 </div></section>
 
 

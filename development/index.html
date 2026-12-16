@@ -155,8 +155,8 @@
     <div class="crumb"><a href="/">Home</a> / Development</div>
     <div class="label">Development</div>
     <h1>New homes in South Florida, from the land up</h1>
-    <p class="lede">M5 finds the land, designs the homes and builds them with licensed &amp; insured Florida contractor partners. Our first project, two townhomes, is now in planning.</p>
-    <div class="ctas"><a class="btn btn-ink" href="#sell">Sell us your lot</a><a class="btn btn-line" href="#buy">Buy a new home</a></div>
+    <p class="lede">M5 finds the land, designs the homes and builds them with licensed &amp; insured Florida contractor partners. Our current project, two new townhomes, is now in planning.</p>
+    <div class="ctas"><a class="btn btn-ink" href="#watch">Get the project presentation</a><a class="btn btn-line" href="#sell">Sell us your land</a></div>
     <div class="meta">Miami-Dade · Broward · design, build and finishes by one team</div>
   </div>
 </section>
@@ -168,7 +168,7 @@
       <div><b>Build and sale</b><span>Construction is performed by licensed &amp; insured Florida contractor partners under their own permit and contract. The finished homes are offered first to the people on our list.</span></div>
       </div></div></section>
 
-<section class="sec" id="sell"><div class="wrap"><div class="label">Path 1</div><h2>Sell us your lot</h2><div class="prose">
+<section class="sec" id="sell"><div class="wrap"><div class="label">Path 1</div><h2>Sell us your land</h2><div class="prose">
       <p>We buy vacant lots from owners and agents. If yours fits, you deal with one team that has already checked the numbers, and you get a written answer either way.</p>
       <ul>
       <li><strong>Where.</strong> Miami-Dade and Broward.</li>
@@ -189,7 +189,7 @@
 </div></section>
 
 <section class="sec alt" id="buy"><div class="wrap"><div class="label">Path 2</div><h2>Buy a new home</h2><div class="prose">
-      <p>Our first project is two new townhomes in South Florida. Plans, finishes and pricing go to the people on the list first, before the homes are offered anywhere else.</p>
+      <p>Our current project is two new townhomes in South Florida. Plans, finishes and pricing go to the people on the list first, before the homes are offered anywhere else.</p>
       <ul>
       <li><strong>Designed by the team behind our interiors.</strong> Layouts, light and materials chosen as one composition.</li>
       <li><strong>Built for Florida.</strong> Impact-rated openings and flood-zone requirements are planned into the design from the start.</li>
@@ -207,7 +207,7 @@
   </form>
 </div></section>
 
-<section class="sec" id="watch"><div class="wrap"><div class="label">For investors</div><h2>Watch: how our first project works</h2>
+<section class="sec" id="watch"><div class="wrap"><div class="label">For investors</div><h2>Watch: how our projects come together</h2>
 <style>
 #watch .vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px 0}
 #watch .vp{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#1d1b18;cursor:pointer}
@@ -217,7 +217,7 @@
 #watch .vp .play:after{content:"";position:absolute;left:22px;top:17px;border-left:16px solid #1d1b18;border-top:11px solid transparent;border-bottom:11px solid transparent}
 @media(max-width:720px){#watch .vgrid{grid-template-columns:1fr 1fr}}
 </style>
-<div class="prose"><p>Short videos on how a project like ours comes together: the land, the design of two new townhomes, construction with licensed &amp; insured Florida contractor partners, and the sale. They explain the process, not a promise of returns.</p></div>
+<div class="prose"><p>Short videos on how a project like ours comes together: the land, the design of two new townhomes, construction with licensed &amp; insured Florida contractor partners, and the sale. Leave your contact and our manager will send the presentation and answer your questions.</p></div>
 <div class="vgrid">
 <div class="vp" data-src="" role="button" tabindex="0" aria-label="Video: the land"><img src="/img/p/villa-double-height-rooftop-pool/01-double-height-living-t.webp" alt="" loading="lazy" decoding="async"><span class="play"></span><span class="soon">01 · The land · coming soon</span></div>
 <div class="vp" data-src="" role="button" tabindex="0" aria-label="Video: the design"><img src="/img/w_villa-living-t.webp" alt="" loading="lazy" decoding="async"><span class="play"></span><span class="soon">02 · Two townhomes · coming soon</span></div>
@@ -228,19 +228,20 @@
 <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
 <label class="sr-only" for="inv-name">Your name</label><input id="inv-name" type="text" name="name" placeholder="Your name" autocomplete="name" required>
 <label class="sr-only" for="inv-email">Email</label><input id="inv-email" type="email" name="email" placeholder="Email" autocomplete="email" required>
+<label class="sr-only" for="inv-phone">Phone (optional)</label><input id="inv-phone" type="tel" name="phone" placeholder="Phone (optional)" autocomplete="tel">
 <button class="btn btn-ink" type="submit">Get the project presentation</button>
-<p class="lf-note">We send the presentation by email. <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms</a></p>
+<p class="lf-note">Leave your contact, our manager sends the deck and answers your questions. <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms</a></p>
 <p class="lf-err" hidden>Your request has not been confirmed yet — please try again or write to hello@m5miami.com.</p>
 <p class="lf-ok" hidden>Thank you — we received your request and will email you the presentation.</p>
 </form>
 <script>
 (function(){
 document.querySelectorAll('#watch .vp').forEach(function(el){function go(){var u=el.getAttribute('data-src');if(!u||el.querySelector('video'))return;var v=document.createElement('video');v.src=u;v.controls=true;v.autoplay=true;v.playsInline=true;el.appendChild(v);var s=el.querySelector('.soon');if(s)s.remove();var p=el.querySelector('.play');if(p)p.remove();if(window.m5track)m5track('video_play',{placement:'development_watch'})}el.addEventListener('click',go);el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
-var f=document.getElementById('invForm');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();if(f._honey.value)return;var n=f.name.value.trim(),m=f.email.value.trim(),err=f.querySelector('.lf-err'),ok=f.querySelector('.lf-ok'),b=f.querySelector('button');
+var f=document.getElementById('invForm');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();if(f._honey.value)return;var n=f.name.value.trim(),m=f.email.value.trim(),ph=f.phone.value.trim(),err=f.querySelector('.lf-err'),ok=f.querySelector('.lf-ok'),b=f.querySelector('button');
 if(!n||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){f.reportValidity&&f.reportValidity();return}
 if(!window.m5lead){err.hidden=false;return}
 b.disabled=true;err.hidden=true;ok.hidden=true;f._sid=f._sid||m5uuid();
-m5lead({submission_id:f._sid,intent:'lead',name:n,email:m,details:'Investor: project presentation request',lang:'en',service:'development',form_source:'development_investor'}).then(function(r){b.disabled=false;if(!r.ok){err.hidden=false;return}f._sid=null;f.reset();ok.hidden=false;if(window.m5track)m5track('lead_submit',{placement:'development_investor'})})});
+m5lead({submission_id:f._sid,intent:'lead',name:n,email:m,phone:ph,details:'Investor: project presentation request',lang:'en',service:'development',form_source:'development_investor'}).then(function(r){b.disabled=false;if(!r.ok){err.hidden=false;return}f._sid=null;f.reset();ok.hidden=false;if(window.m5track)m5track('lead_submit',{placement:'development_investor'})})});
 })();
 </script>
 </div></section>
@@ -249,7 +250,7 @@ m5lead({submission_id:f._sid,intent:'lead',name:n,email:m,details:'Investor: pro
       <p>Completed projects by the M5 team, photographed after handover. See more in <a href="/work/">our work</a>.</p>
       <div class="grid"><a class="card" href="/projects/villa-white-courtyard-spiral-stair.html"><img src="/img/w_villa-spiral-t.webp" width="2000" height="1333" alt="Double-height living room with a sculpted white spiral stair" loading="lazy" decoding="async"><span class="tag">VILLA</span><div class="cap"><h3>White courtyard villa</h3><div class="m"><span>3 BEDROOMS</span><span>COURTYARD POOL</span></div><span class="go">View project &#8594;</span></div></a><a class="card" href="/projects/villa-grey-marble-walnut.html"><img src="/img/w_villa-living-t.webp" width="2000" height="1333" alt="Double-height living room with a white sectional and a grey marble stair" loading="lazy" decoding="async"><span class="tag">VILLA</span><div class="cap"><h3>Grey marble &amp; walnut villa</h3><div class="m"><span>1,378 SQ FT</span><span>2 BEDROOMS</span></div><span class="go">View project &#8594;</span></div></a><a class="card" href="/projects/villa-double-height-rooftop-pool.html"><img src="/img/p/villa-double-height-rooftop-pool/01-double-height-living-t.webp" width="2000" height="1333" alt="Double-height living room with a suspended LED light sculpture and a marble stair" loading="lazy" decoding="async"><span class="tag">VILLA</span><div class="cap"><h3>Double-height villa with rooftop</h3><div class="m"><span>4,500 SQ FT</span><span>36 FT CEILINGS</span></div><span class="go">View project &#8594;</span></div></a></div></div></div></section>
 
-<section class="sec alt" id="faq"><div class="wrap"><div class="label">FAQ</div><h2>Questions</h2><div class="faq"><details><summary>Do you buy lots directly from owners?</summary><p>Yes. We review vacant lots offered by owners and by agents in Miami-Dade and Broward. Send the address or folio number and we look at zoning, flood zone and title first.</p></details><details><summary>Are the townhomes for sale now?</summary><p>Not yet. The first project is in planning. Join the list and you will hear about plans, finishes and pricing first.</p></details><details><summary>Who builds the homes?</summary><p>Design is done by the M5 team. Construction is performed by licensed &amp; insured Florida contractor partners under their own permit and contract.</p></details><details><summary>Do you still do Venetian plaster and renovations?</summary><p>Yes. <a href="/venetian-plaster/">Venetian plaster</a> by our own masters and <a href="/home-renovation/">home renovation</a> continue alongside development.</p></details></div></div></section>
+<section class="sec alt" id="faq"><div class="wrap"><div class="label">FAQ</div><h2>Questions</h2><div class="faq"><details><summary>Do you buy lots directly from owners?</summary><p>Yes. We review vacant lots offered by owners and by agents in Miami-Dade and Broward. Send the address or folio number and we look at zoning, flood zone and title first.</p></details><details><summary>Are the townhomes for sale now?</summary><p>Not yet. The project is in planning. Join the list and you will hear about plans, finishes and pricing first.</p></details><details><summary>Who builds the homes?</summary><p>Design is done by the M5 team. Construction is performed by licensed &amp; insured Florida contractor partners under their own permit and contract.</p></details><details><summary>Do you still do Venetian plaster and renovations?</summary><p>Yes. <a href="/venetian-plaster/">Venetian plaster</a> by our own masters and <a href="/home-renovation/">home renovation</a> continue alongside development.</p></details></div></div></section>
 </main>
 
 <section class="cta">
