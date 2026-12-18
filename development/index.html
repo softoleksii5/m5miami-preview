@@ -195,6 +195,22 @@
       <li><strong>Built for Florida.</strong> Impact-rated openings and flood-zone requirements are planned into the design from the start.</li>
       <li><strong>Finished by hand.</strong> <a href="/venetian-plaster/">Venetian plaster</a> by our own masters where it suits the room.</li>
       </ul></div>
+  <style>
+  #buy .xh{position:relative;display:block;margin:28px 0 30px;aspect-ratio:21/9;overflow:hidden;background:#14120F;color:#F4EEE4}
+  #buy .xh img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+  #buy .xh:hover img{transform:scale(1.04)}
+  #buy .xh::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,18,15,.78) 0%,rgba(20,18,15,.35) 46%,rgba(20,18,15,0) 72%)}
+  #buy .xh .xh-t{position:absolute;z-index:2;left:clamp(18px,4vw,48px);bottom:clamp(18px,4vw,44px);max-width:440px}
+  #buy .xh .xh-l{font-family:var(--font-label);font-weight:var(--fw-medium);font-size:var(--fs-label);letter-spacing:.16em;text-transform:uppercase;color:#D9B87C}
+  #buy .xh .xh-h{display:block;font-family:var(--font-display);font-size:clamp(30px,4vw,52px);line-height:1.04;margin:8px 0 10px}
+  #buy .xh .xh-p{display:block;font-size:15px;line-height:1.5;color:#E4DCCD;margin-bottom:18px}
+  #buy .xh .btn{pointer-events:none}
+  @media(max-width:700px){#buy .xh{aspect-ratio:4/5}#buy .xh::after{background:linear-gradient(180deg,rgba(20,18,15,0) 30%,rgba(20,18,15,.86) 78%)}#buy .xh img{object-position:32% 50%}}
+  </style>
+  <a class="xh" href="/explore/" aria-label="Explore the home: interactive walkthrough of the townhome concept">
+    <picture><source srcset="/explore/img/ext_dusk.webp" type="image/webp"><img src="/explore/img/ext_dusk.jpg" alt="Two modern townhomes with private pools at dusk, seen from the garden" width="2000" height="1117" loading="lazy"></picture>
+    <span class="xh-t"><span class="xh-l">Interactive walkthrough</span><span class="xh-h">Explore the home</span><span class="xh-p">Pick a floor, open a room and look around before a single wall is built.</span><span class="btn btn-bone">Open the walkthrough</span></span>
+  </a>
   <form class="lf-form" data-service="development" data-source="development_buyer" data-lang="en" onsubmit="return m5InlineSubmit(event)">
     <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
     <label class="sr-only" for="development_buyer-name">Your name</label><input id="development_buyer-name" type="text" name="name" placeholder="Your name" autocomplete="name" required>
