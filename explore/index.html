@@ -199,7 +199,7 @@ img{display:block}
         <div class="res" role="group" aria-label="Choose a residence"><button data-res="A" aria-pressed="true">Residence A</button><button data-res="B" aria-pressed="false">Residence B</button></div>
         <div class="eyebrow" data-eyebrow="Ground floor">Residence A · Ground floor</div>
         <h2>Living level</h2>
-        <p>Each townhome has its own garage, an open kitchen, dining and living space, and a private patio with a pool.</p>
+        <p>Each townhome has its own entry hall with the staircase, a garage, one open kitchen, dining and living room, and a private patio with a pool.</p>
         <ul class="rooms"></ul>
         <button class="swap" data-go="upper">Go to the upper floor</button>
       </div>
@@ -245,11 +245,13 @@ img{display:block}
 
 <script>
 (function(){
+  /* x, y: hotspot on the plan of Residence A, in percent. mirror: the picture is drawn for the right-hand home. */
   var ROOMS=[
-    {id:'living', floor:'ground', x:44.5, y:55.5, title:'Living room', sub:'Open living and dining under an oak slat ceiling, with one glass wall to the pool.'},
-    {id:'kitchen',floor:'ground', x:26.7, y:56.0, title:'Kitchen', sub:'Sage green cabinetry, a stone island and integrated appliances.'},
-    {id:'patio',  floor:'ground', x:33.2, y:83.0, title:'Patio & pool', sub:'Pergola with a BBQ counter, loungers and a private pool.'},
-    {id:'primary',floor:'upper',  x:16.7, y:56.0, title:'Primary suite', sub:'Oak slat wall and floor-to-ceiling glass to a planted terrace.'},
+    {id:'hall',   floor:'ground', x:16.7, y:33.3, title:'Entry hall', sub:'Floating oak staircase along the outer wall and a direct door to the garage.'},
+    {id:'kitchen',floor:'ground', x:19.5, y:56.0, title:'Kitchen', sub:'Sage green cabinetry, a stone island and a bar niche.'},
+    {id:'living', floor:'ground', x:40.5, y:56.0, title:'Living & dining', sub:'One open room under an oak slat ceiling, with a full glass wall to the pool.'},
+    {id:'patio',  floor:'ground', x:33.2, y:83.0, title:'Patio & pool', sub:'Pergola with a BBQ counter, loungers and a private pool.', mirror:true},
+    {id:'primary',floor:'upper',  x:16.7, y:56.0, title:'Primary suite', sub:'Oak slat wall and floor-to-ceiling glass to a planted terrace.', mirror:true},
     {id:'bath',   floor:'upper',  x:44.8, y:62.0, title:'Primary bath', sub:'Freestanding stone tub, double vanity and a walk-in shower.'},
     {id:'guest',  floor:'upper',  x:41.0, y:27.8, title:'Guest bedroom', sub:'Built-in wardrobe, a desk and a full-height street window.'}
   ];
@@ -326,11 +328,11 @@ img{display:block}
 
   /* room viewer */
   var modal=$('#modal'), pano=$('#pano'), img=$('#rImg'), thumb=$('#rThumb');
-  var idx=0, x=0, max=0, auto=false, dir=1, last=0, opener=null;
+  var idx=0, x=0, max=0, auto=false, dir=1, last=0, opener=null, flip=false;
   var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function place(){
     x=Math.max(0,Math.min(max,x));
-    img.style.transform='translate3d('+(res==='B'?x:-x)+'px,0,0)';
+    img.style.transform='translate3d('+(flip?x:-x)+'px,0,0)';
     var w=img.offsetWidth||1, vw=pano.clientWidth;
     thumb.style.width=Math.min(100,vw/w*100)+'%';
     thumb.style.left=(x/w*100)+'%';
@@ -354,7 +356,7 @@ img{display:block}
     if(from)opener=from;
     auto=false; img.classList.remove('ready');
     $('#rEyebrow').textContent='Residence '+res+' · '+FLOOR[r.floor]+' · Room '+pad(idx+1);
-    pano.classList.toggle('flip',res==='B');
+    flip=(res==='B')!==!!r.mirror; pano.classList.toggle('flip',flip);
     $('#rTitle').textContent=r.title; $('#rSub').textContent=r.sub;
     img.alt=r.title+' of Residence '+res+', townhome concept';
     img.onload=function(){measure(true);img.classList.add('ready');dir=1;startAuto()};
