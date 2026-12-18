@@ -207,14 +207,14 @@ img{display:block}
 
     <section class="view plan" data-name="upper" aria-label="Upper floor">
       <div class="sheet">
-        <picture><source srcset="img/plan_upper.webp" type="image/webp"><img src="img/plan_upper.jpg" alt="Upper floors of the two mirrored townhomes seen from above: primary suite, bathrooms and guest bedroom in each" width="1400" height="1400" loading="lazy"></picture>
+        <picture><source srcset="img/plan_upper.webp" type="image/webp"><img src="img/plan_upper.jpg" alt="Upper floors of the two mirrored townhomes seen from above: three bedrooms, bathrooms and a walk-in closet in each" width="1400" height="1400" loading="lazy"></picture>
         <button class="dim" data-swap aria-label="Switch to the other residence"><i></i></button>
       </div>
       <div class="side">
         <div class="res" role="group" aria-label="Choose a residence"><button data-res="A" aria-pressed="true">Residence A</button><button data-res="B" aria-pressed="false">Residence B</button></div>
         <div class="eyebrow" data-eyebrow="Upper floor">Residence A · Upper floor</div>
-        <h2>Private level</h2>
-        <p>A primary suite with its own bath on the garden side and a guest bedroom on the street side.</p>
+        <h2>Three bedrooms</h2>
+        <p>Three bedrooms in each townhome: the primary suite and a second bedroom on the garden side, a third bedroom on the street side, with the bathrooms and a walk-in closet between them.</p>
         <ul class="rooms"></ul>
         <button class="swap" data-go="ground">Back to the ground floor</button>
       </div>
@@ -252,8 +252,9 @@ img{display:block}
     {id:'living', floor:'ground', x:40.5, y:56.0, title:'Living & dining', sub:'One open room under an oak slat ceiling, with a full glass wall to the pool.'},
     {id:'patio',  floor:'ground', x:33.2, y:83.0, title:'Patio & pool', sub:'Pergola with a BBQ counter, loungers and a private pool.', mirror:true},
     {id:'primary',floor:'upper',  x:16.7, y:56.0, title:'Primary suite', sub:'Oak slat wall and floor-to-ceiling glass to a planted terrace.', mirror:true},
-    {id:'bath',   floor:'upper',  x:44.8, y:62.0, title:'Primary bath', sub:'Freestanding stone tub, double vanity and a walk-in shower.'},
-    {id:'guest',  floor:'upper',  x:41.0, y:27.8, title:'Guest bedroom', sub:'Built-in wardrobe, a desk and a full-height street window.'}
+    {id:'bed2',   floor:'upper',  x:43.8, y:58.3, title:'Bedroom 2', sub:'Garden side, with a built-in wardrobe and glass to the terrace over the pool.', mirror:true},
+    {id:'guest',  floor:'upper',  x:38.0, y:26.5, title:'Bedroom 3', sub:'Street side, with a built-in wardrobe, a desk and a full-height window.'},
+    {id:'bath',   floor:'upper',  x:46.0, y:38.5, title:'Bathroom', sub:'Freestanding stone tub, a walk-in shower and a skylight.'}
   ];
   var res='A';
   var FLOOR={ground:'Ground floor',upper:'Upper floor'};
