@@ -170,8 +170,8 @@ img{display:block}
 
     <section class="view ext on" data-name="ext" aria-label="Exterior">
       <div class="frame">
-        <picture><source srcset="img/ext_day.webp" type="image/webp"><img src="img/ext_day.jpg" alt="Two mirrored modern townhomes with white frames, wood cladding and concrete walls, street view by day" width="2000" height="1116"></picture>
-        <picture><source srcset="img/ext_dusk.webp" type="image/webp"><img class="dusk" id="dusk" src="img/ext_dusk.jpg" alt="" width="2000" height="1116"></picture>
+        <picture><source srcset="img/ext_day.webp" type="image/webp"><img src="img/ext_day.webp" alt="Two mirrored modern townhomes with white frames, wood cladding and concrete walls, street view by day" width="2000" height="1116"></picture>
+        <picture><source srcset="img/ext_dusk.webp" type="image/webp"><img class="dusk" id="dusk" src="img/ext_dusk.webp" alt="" width="2000" height="1116"></picture>
         <div class="shade"></div>
         <button class="zone a" data-res="A" data-go="ground" aria-label="Open Residence A, the left townhome"><i>Residence A</i></button>
         <button class="zone b" data-res="B" data-go="ground" aria-label="Open Residence B, the right townhome"><i>Residence B</i></button>
@@ -192,7 +192,7 @@ img{display:block}
 
     <section class="view plan" data-name="ground" aria-label="Ground floor">
       <div class="sheet">
-        <picture><source srcset="img/plan_ground.webp" type="image/webp"><img src="img/plan_ground.jpg" alt="Ground floors of the two mirrored townhomes seen from above: garage, kitchen, dining, living room, patio and pool in each" width="1400" height="1400" loading="lazy"></picture>
+        <picture><source srcset="img/plan_ground.webp" type="image/webp"><img src="img/plan_ground.webp" alt="Ground floors of the two mirrored townhomes seen from above: garage, kitchen, dining, living room, patio and pool in each" width="1400" height="1400" loading="lazy"></picture>
         <button class="dim" data-swap aria-label="Switch to the other residence"><i></i></button>
       </div>
       <div class="side">
@@ -207,7 +207,7 @@ img{display:block}
 
     <section class="view plan" data-name="upper" aria-label="Upper floor">
       <div class="sheet">
-        <picture><source srcset="img/plan_upper.webp" type="image/webp"><img src="img/plan_upper.jpg" alt="Upper floors of the two mirrored townhomes seen from above: three bedrooms, bathrooms and a walk-in closet in each" width="1400" height="1400" loading="lazy"></picture>
+        <picture><source srcset="img/plan_upper.webp" type="image/webp"><img src="img/plan_upper.webp" alt="Upper floors of the two mirrored townhomes seen from above: three bedrooms, bathrooms and a walk-in closet in each" width="1400" height="1400" loading="lazy"></picture>
         <button class="dim" data-swap aria-label="Switch to the other residence"><i></i></button>
       </div>
       <div class="side">
@@ -259,7 +259,7 @@ img{display:block}
   var res='A';
   var FLOOR={ground:'Ground floor',upper:'Upper floor'};
   var webp=(function(){try{return document.createElement('canvas').toDataURL('image/webp').indexOf('data:image/webp')===0}catch(e){return false}})();
-  function src(id){return 'img/room_'+id+(webp?'.webp':'.jpg')}
+  function src(id){return 'img/room_'+id+(webp?'.webp':'.webp')}
   function pad(n){return (n<10?'0':'')+n}
   function $(s,r){return (r||document).querySelector(s)}
   function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
